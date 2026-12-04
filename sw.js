@@ -1,6 +1,6 @@
 // KARMA Calculator service worker: caches the app shell for offline use.
 // The model is embedded in index.html, so no network is needed after the first visit.
-var CACHE = "karma-v2.2.0";
+var CACHE = "karma-v2.2.1";
 // Pretendard font files (stylesheet + woff2 from jsDelivr) are kept in their own cache once fetched.
 var FONTS = "karma-fonts-v1";
 var FONT_HOST = "https://cdn.jsdelivr.net";

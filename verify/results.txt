@@ -1,0 +1,7 @@
+example: 3-month = 0.07108110189437866  3-year = 0.1899453103542328
+PASS example matches R output 0.0710811 / 0.1899453 to 6 decimals
+PASS embedded M3 model identical to model/karma_3m.json (100 trees)
+PASS embedded Y3 model identical to model/karma_3y.json (100 trees)
+PASS random: 400 inputs x 2 models = 800 values vs xgboost 3.2.0, max abs diff 5.960e-8 (displayed values differing: probability 4 d.p. 1, percent 1 d.p. 0)
+PASS edge: 100 inputs x 2 models = 200 values vs xgboost 3.2.0, max abs diff 5.960e-8 (displayed values differing: probability 4 d.p. 0, percent 1 d.p. 0)
+all checks passed

@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this calculator, please cite the original KARMA article."
+title: "KARMA Calculator"
+version: "2.0.0"
+date-released: "2026-12-04"
+abstract: "Browser-based calculator for the KARMA model (3-month and 3-year mortality after acute myocardial infarction)."
+authors:
+  - family-names: Jeon
+    given-names: Ki-Hyun
+    affiliation: "Seoul National University Bundang Hospital"
+preferred-citation:
+  type: article
+  title: "Korean Artificial Intelligence-Based Risk Model for Predicting Mortality After Acute Myocardial Infarction"
+  journal: "Journal of the American Heart Association"
+  year: 2026
+  month: 8
+  volume: 15
+  issue: 15
+  start: "e049214"
+  doi: "10.1161/JAHA.126.049214"
+  authors:
+    - family-names: Kim
+      given-names: Sun-Hwa
+    - family-names: Yoo
+      given-names: Jae Hyeok
+    - family-names: Park
+      given-names: Jin Joo
+    - family-names: Yoon
+      given-names: Chang-Hwan
+    - family-names: Tobin
+      given-names: Shane
+    - family-names: Campagnari
+      given-names: Claudio
+    - family-names: Yagil
+      given-names: Avi
+    - family-names: Chae
+      given-names: In-Ho
+    - family-names: Seong
+      given-names: In-Whan
+    - family-names: Chae
+      given-names: Shung Chull
+    - family-names: Kim
+      given-names: Juhan
+    - family-names: Ahn
+      given-names: Youngkeun
+    - family-names: Gwon
+      given-names: Hyeon-Cheol
+    - family-names: Hwang
+      given-names: Jin-Yong
+    - family-names: Hwang
+      given-names: Kyung-Kuk
+    - family-names: Jeong
+      given-names: Myung Ho
+    - family-names: Greenberg
+      given-names: Barry

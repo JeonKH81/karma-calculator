@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+# Never commit patient-level data or original training artifacts
+*.xlsx
+*.csv
+*.xgb
+*.zip
+*.R
+*.Rhistory
+.Rhistory

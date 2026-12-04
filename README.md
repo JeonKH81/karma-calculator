@@ -1,6 +1,6 @@
 # KARMA Calculator
 
-**Version 2.0.0 (2026-12-04)**
+**Version 2.1.0 (2026-12-04)**
 
 A browser-based calculator for **KARMA** (Korean Artificial intelligence–based Risk model for acute Myocardial infArction). Enter seven routinely available variables and it shows the predicted probability of death at **3 months** and at **3 years** after acute myocardial infarction.
 
@@ -45,7 +45,7 @@ Kim SH, Yoo JH, Park JJ, Yoon CH, Tobin S, Campagnari C, Yagil A, … Greenberg 
 
 See also `CITATION.cff`.
 
-Model developed by the KARMA investigators; web calculator maintained by Ki-Hyun Jeon, Seoul National University Bundang Hospital.
+Copyright © 2026 Chang-Hwan Yoon, Seoul National University Bundang Hospital. Model developed by the KARMA investigators; web calculator maintained by Ki-Hyun Jeon, Seoul National University Bundang Hospital.
 
 ## Use
 
@@ -64,6 +64,7 @@ Model developed by the KARMA investigators; web calculator maintained by Ki-Hyun
 | `index.html` | The calculator, with both models embedded |
 | `model/karma_3m.json`, `model/karma_3y.json` | The same models in xgboost JSON format (3-month, 3-year) |
 | `manifest.webmanifest`, `sw.js`, `icons/` | Home-screen install and offline support |
+| `assets/cathlab.svg` | Background line drawing of a catheterization laboratory (drawn for this project) |
 | `verify/` | Verification scripts and results |
 | `docs/` | Screenshots |
 
@@ -91,3 +92,10 @@ For research and educational reference only. Not a medical device. Does not repl
 ## License
 
 License: to be determined by the model authors.
+
+Typeface: [Pretendard](https://github.com/orioncactus/pretendard) by Kil Hyung-jin, SIL Open Font License 1.1, loaded from jsDelivr. If it cannot be loaded the page uses the system font.
+
+---
+
+© 2026 Chang-Hwan Yoon, MD, PhD · Seoul National University Bundang Hospital  
+<sub>Model: KARMA investigators · Web calculator: Ki-Hyun Jeon, SNUBH</sub>

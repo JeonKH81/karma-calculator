@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <!-- Cardiac catheterization laboratory, line drawing. Drawn by hand for the KARMA Calculator; no photographs used. -->
+  <defs>
+    <g id="op">
+      <!-- operator in lead apron, profile facing right; origin = head centre -->
+      <path d="M-30 50 Q-36 140 -40 175 Q-42 260 -32 345 L28 345 Q40 260 36 175 Q34 120 30 50 Q0 40 -30 50 Z" fill="#EEF3F6"/>
+      <path d="M-30 50 Q0 40 30 50"/>
+      <path d="M-26 345 L-24 548 H-6 L-4 395 L2 395 L6 548 H24 L26 345" fill="#EEF3F6"/>
+      <path d="M-28 552 H-2 M2 552 H30"/>
+      <path d="M-34 175 H36 M-2 60 L-2 340" stroke-dasharray="2 7"/>
+      <rect x="-20" y="28" width="40" height="16" rx="7" fill="#EEF3F6"/>
+      <circle cx="0" cy="0" r="26" fill="#EEF3F6"/>
+      <path d="M-27 -4 Q-26 -32 2 -32 Q28 -30 28 -6 Q4 -14 -27 -4 Z" fill="#EEF3F6"/>
+      <path d="M14 4 L27 6 L26 18 L12 20"/>
+      <path d="M14 62 C30 100 36 140 42 160 L96 236"/>
+      <path d="M30 56 C48 96 56 130 58 148 L108 226"/>
+      <path d="M96 236 l14 -4 M108 226 l10 4"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#0F2238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- room: ceiling, light panels, floor -->
+    <path d="M0 70 H1600"/>
+    <path d="M60 70 v10 h200 v-10 M560 70 v10 h170 v-10 M900 70 v10 h170 v-10"/>
+    <path d="M60 80 H260 M560 80 H730 M900 80 H1070" stroke-dasharray="4 6"/>
+    <path d="M0 900 H1600"/>
+    <path d="M0 880 H1600" stroke-dasharray="1 9"/>
+    <path d="M120 900 L-40 1000 M420 900 L320 1000 M720 900 L690 1000 M1020 900 L1060 1000 M1320 900 L1430 1000"/>
+
+    <!-- control-room window on the back wall -->
+    <rect x="40" y="440" width="270" height="200" rx="4"/>
+    <path d="M175 440 V640 M60 470 L110 420 M70 520 L150 440" />
+    <path d="M60 600 l40 -40 M80 610 l60 -60" stroke-dasharray="3 6"/>
+
+    <!-- ceiling-suspended monitor bank -->
+    <path d="M375 70 V150 M300 150 H500 M300 150 V160 M500 150 V160"/>
+    <rect x="186" y="160" width="236" height="152" rx="5" fill="#EEF3F6"/>
+    <rect x="196" y="168" width="216" height="136" rx="2"/>
+    <rect x="428" y="160" width="136" height="74" rx="5" fill="#EEF3F6"/>
+    <rect x="428" y="240" width="136" height="74" rx="5" fill="#EEF3F6"/>
+    <!-- coronary angiogram on the main monitor: guiding catheter, left main, LAD, diagonals, LCx, obtuse marginal -->
+    <g stroke-width="2.6">
+      <path d="M300 304 C300 270 252 252 262 222"/>
+      <path d="M262 222 L286 212"/>
+      <path d="M286 212 C322 204 352 232 376 290"/>
+      <path d="M318 211 C334 232 340 250 344 274"/>
+      <path d="M342 232 C362 242 382 252 398 256"/>
+      <path d="M286 212 C302 232 296 262 280 294"/>
+      <path d="M293 246 C310 256 320 268 322 290"/>
+    </g>
+    <path d="M330 220 l-6 8 M346 240 l-6 8 M360 262 l-6 7" stroke-width="1.4"/>
+    <!-- haemodynamic waveforms -->
+    <path d="M436 200 h12 l3 -3 3 3 h6 l2 4 4 -24 4 28 3 -8 h12 q6 -8 12 0 h8 l3 -3 3 3 h6 l2 4 4 -24 4 28 3 -8 h12" stroke-width="1.6"/>
+    <path d="M436 300 c6 -36 14 -30 18 -20 c2 6 4 6 6 2 c3 -6 6 -2 8 18 c6 -36 14 -30 18 -20 c2 6 4 6 6 2 c3 -6 6 -2 8 18 c6 -36 14 -30 18 -20 c2 6 4 6 6 2 c3 -6 6 -2 8 18" stroke-width="1.6"/>
+
+    <!-- operating light -->
+    <path d="M720 70 V112 L668 150 V162"/>
+    <path d="M598 196 Q600 150 668 148 Q736 150 738 196 Z" fill="#EEF3F6"/>
+    <ellipse cx="668" cy="196" rx="70" ry="10"/>
+    <path d="M668 206 V218"/>
+    <circle cx="668" cy="178" r="6"/>
+
+    <!-- ceiling-hung lead glass shield -->
+    <path d="M830 70 V140 L800 180 V258"/>
+    <path d="M752 262 Q800 252 848 262 L842 420 Q796 432 758 420 Z"/>
+    <path d="M770 292 L812 280 M772 316 L826 300" stroke-dasharray="3 6"/>
+
+    <!-- C-arm: ceiling carriage, column, L-arm, rotation hub, C, detector, tube -->
+    <rect x="1360" y="70" width="120" height="30" rx="3"/>
+    <path d="M1400 100 V540 M1440 100 V580"/>
+    <path d="M1300 540 H1400 M1300 580 H1440"/>
+    <path d="M960 250 A310 310 0 0 1 960 870 L960 840 A280 280 0 0 0 960 280 Z" fill="#EEF3F6"/>
+    <path d="M960 265 A295 295 0 0 1 960 855" stroke-dasharray="2 10"/>
+    <circle cx="1262" cy="560" r="42" fill="#EEF3F6"/>
+    <circle cx="1262" cy="560" r="16"/>
+    <rect x="860" y="196" width="200" height="58" rx="6" fill="#EEF3F6"/>
+    <rect x="874" y="236" width="172" height="10" rx="2"/>
+    <path d="M930 196 V176 H990 V196"/>
+    <path d="M926 820 L938 796 H982 L994 820" fill="#EEF3F6"/>
+    <rect x="896" y="820" width="128" height="54" rx="10" fill="#EEF3F6"/>
+    <circle cx="960" cy="847" r="10"/>
+    <path d="M960 790 V612" stroke-dasharray="2 8"/>
+
+    <!-- patient table -->
+    <path d="M1060 616 L1076 880 H1176 L1192 616" fill="#EEF3F6"/>
+    <path d="M1036 880 H1216 V896 H1036 Z" fill="#EEF3F6"/>
+    <path d="M380 596 C382 578 420 572 470 572 L640 568 C700 560 760 552 840 552 C920 552 984 556 1040 566 C1080 572 1108 580 1124 594" fill="#EEF3F6"/>
+    <ellipse cx="1160" cy="592" rx="38" ry="6" fill="#EEF3F6"/>
+    <circle cx="1160" cy="566" r="22" fill="#EEF3F6"/>
+    <path d="M1168 548 q8 6 6 16"/>
+    <rect x="360" y="596" width="860" height="18" rx="4" fill="#EEF3F6"/>
+    <path d="M366 614 L354 692 Q500 704 650 692 Q800 682 960 694 L1004 614 Z" fill="#EEF3F6"/>
+    <path d="M440 620 L432 694 M560 620 L556 698 M700 620 L706 690 M860 620 L872 688" stroke-dasharray="3 7"/>
+    <!-- sterile drape fold & access site -->
+    <path d="M820 560 q20 -8 40 0"/>
+
+    <!-- operators in lead aprons -->
+    <use xlink:href="#op" href="#op" x="730" y="346"/>
+    <use xlink:href="#op" href="#op" x="520" y="356"/>
+  </g>
+</svg>

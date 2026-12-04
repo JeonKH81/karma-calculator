@@ -1,7 +1,7 @@
 {
   "name": "KARMA Calculator",
   "short_name": "KARMA",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "3-month and 3-year mortality after acute myocardial infarction. Computed on your device.",
   "start_url": "./",
   "scope": "./",

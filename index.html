@@ -23,7 +23,8 @@
     --rule: #C9D4DD;       /* lines, field borders */
     --field: #FFFFFF;
     --accent: #A3242B;     /* focus, errors, disclaimer */
-    --scene-opacity: 0.08;
+    --scene-opacity: 0.28;
+    --sheet: rgba(238, 243, 246, 0.5);   /* frosted sheet under text, keeps contrast over the photograph */
     /* readout: a cath-lab monitor */
     --mon: #0E1D2F;
     --mon-edge: #24384F;
@@ -37,7 +38,7 @@
   @media (prefers-color-scheme: dark) {
     :root {
       --ground: #0A1420; --ink: #E6EDF4; --graphite: #9AABBD; --rule: #2A3C50; --field: #111F30;
-      --accent: #F0767C; --scene-opacity: 0.07;
+      --accent: #F0767C; --scene-opacity: 0.55; --sheet: rgba(10, 20, 32, 0.55);
       --mon: #050C15; --mon-edge: #2E4660;
     }
   }
@@ -49,16 +50,21 @@
   :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-  /* background: hand-drawn cath lab, fixed behind everything */
-  .scene { position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: var(--scene-opacity);
-           background: url(assets/cathlab.svg) no-repeat 62% 46% / cover; }
-  @media (prefers-color-scheme: dark) { .scene { filter: invert(1) hue-rotate(180deg); } }
-  @media (max-aspect-ratio: 1/1) { .scene { background-size: auto 100%; background-position: 64% 50%; } }
+  /* background: cath-lab photograph in navy duotone, fixed; clear at the top, fading towards the bottom */
+  .scene { position: fixed; inset: 0; z-index: -1; pointer-events: none;
+           opacity: calc(var(--scene-opacity) * var(--fade, 1));
+           background: url(assets/cathlab.jpg) no-repeat 50% 38% / cover;
+           -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 55%, rgba(0,0,0,0.35) 100%);
+                   mask-image: linear-gradient(to bottom, #000 0, #000 55%, rgba(0,0,0,0.35) 100%); }
+  @media (prefers-color-scheme: dark) { .scene { filter: brightness(0.42) contrast(1.1); } }
+  @media (max-aspect-ratio: 1/1) { .scene { background-position: 52% 40%; } }
+  .sheet { background: var(--sheet); border-radius: 14px; }
 
   .wrap { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
 
   /* masthead */
-  header.top { padding: 26px 0 18px; }
+  header.top { padding: 18px 0 14px; }
+  header.top .wrap.sheet { padding: 14px 20px; }
   header.top .wrap { display: flex; align-items: baseline; gap: 6px 16px; flex-wrap: wrap; }
   .mark { margin: 0; font-size: 2.1rem; line-height: 1; font-weight: 800; letter-spacing: -0.035em; }
   .mark span { font-weight: 300; letter-spacing: -0.02em; color: var(--graphite); }
@@ -67,7 +73,7 @@
 
   /* calculator */
   .calc { display: grid; grid-template-columns: 1fr; }
-  form { padding: 4px 0 22px; }
+  form { padding: 4px 16px 22px; margin: 0 -16px; }
   .field { display: grid; grid-template-columns: 1fr minmax(150px, 48%); align-items: center; gap: 12px;
            padding: 13px 0; border-bottom: 1px solid var(--rule); }
   .field:first-child { border-top: 1px solid var(--rule); }
@@ -146,7 +152,7 @@
   .status.err { color: #FFB3B6; font-weight: 600; }
 
   /* about */
-  .about { padding: 40px 0 10px; margin-top: 30px; border-top: 1px solid var(--rule); }
+  .about { padding: 30px 20px 14px; margin: 30px -20px 0; }
   .about h2 { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.03em; margin: 0 0 12px; }
   .about h3 { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--graphite); margin: 30px 0 8px; }
   .about p, .about li { max-width: 68ch; }
@@ -159,7 +165,8 @@
   table.auc tr.karma td { font-weight: 750; }
   .cite { font-size: 0.92rem; }
   .small { font-size: 0.85rem; color: var(--graphite); }
-  footer { padding: 24px 0 44px; border-top: 1px solid var(--rule); margin-top: 28px; font-size: 0.9rem; }
+  footer { padding: 24px 0 44px; margin-top: 20px; font-size: 0.9rem; }
+  footer .wrap.sheet { padding: 18px 20px; }
   footer p { margin: 4px 0; }
   footer .local { font-weight: 650; }
   footer .copy { margin-top: 18px; font-weight: 600; }
@@ -167,7 +174,7 @@
 
   @media (min-width: 900px) {
     .calc { grid-template-columns: minmax(0, 1fr) 420px; gap: 52px; align-items: start; }
-    form { padding-top: 22px; }
+    form { padding: 22px 24px 24px; margin: 22px 0 0; }
     .readout { position: sticky; top: 24px; bottom: auto; margin: 22px 0 0; padding: 20px 26px 22px;
                border: 1px solid var(--mon-edge); border-radius: 14px;
                box-shadow: 0 24px 60px -24px rgba(15, 34, 56, 0.55), 0 0 0 6px rgba(15, 34, 56, 0.05); }
@@ -209,16 +216,16 @@
 <body>
 <div class="scene" aria-hidden="true"></div>
 <header class="top">
-  <div class="wrap">
+  <div class="wrap sheet">
     <h1 class="mark">KARMA <span>Calculator</span></h1>
     <p class="tagline">Mortality after acute myocardial infarction, from seven routine variables</p>
-    <span class="ver">v2.1.0 (2026-12-04)</span>
+    <span class="ver">v2.2.0 (2026-12-04)</span>
   </div>
 </header>
 
 <main class="wrap">
   <div class="calc">
-    <form id="f" autocomplete="off" novalidate onsubmit="return false">
+    <form id="f" class="sheet" autocomplete="off" novalidate onsubmit="return false">
       <div class="field" data-k="age">
         <label class="name" for="age">Age</label>
         <div class="box"><input id="age" type="text" inputmode="numeric" enterkeyhint="next" aria-describedby="why-age"><span class="unit">years</span></div>
@@ -298,7 +305,7 @@
     </section>
   </div>
 
-  <section class="about" id="about">
+  <section class="about sheet" id="about">
     <h2>About KARMA</h2>
     <p class="disclaimer">For research and educational reference only. Not a medical device. Does not replace clinical judgment.</p>
     <p>KARMA (Korean Artificial intelligence–based Risk model for acute Myocardial infArction) estimates the probability of death at 3 months and at 3 years after acute myocardial infarction. It is a boosted decision tree model built on seven routinely available variables: age, Killip class, heart rate, hemoglobin, white blood cell count, left ventricular ejection fraction and beta-blocker prescription at discharge.</p>
@@ -321,14 +328,15 @@
     <p class="cite">Kim SH, Yoo JH, Park JJ, Yoon CH, Tobin S, Campagnari C, Yagil A, … Greenberg B. Korean Artificial Intelligence–Based Risk Model for Predicting Mortality After Acute Myocardial Infarction. <i>J Am Heart Assoc</i>. 2026;15(15):e049214. <a href="https://doi.org/10.1161/JAHA.126.049214" rel="noopener">doi:10.1161/JAHA.126.049214</a></p>
 
     <h3>Version</h3>
-    <p>v2.1.0 (2026-12-04). Copyright © 2026 Chang-Hwan Yoon, Seoul National University Bundang Hospital. Model developed by the KARMA investigators; web calculator maintained by Ki-Hyun Jeon, Seoul National University Bundang Hospital.</p>
+    <p>v2.2.0 (2026-12-04). Copyright © 2026 Chang-Hwan Yoon, Seoul National University Bundang Hospital. Model developed by the KARMA investigators; web calculator maintained by Ki-Hyun Jeon, Seoul National University Bundang Hospital.</p>
+    <p class="small">Background photograph: U.S. Navy, Naval Medical Center San Diego (public domain), via Wikimedia Commons.</p>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="wrap sheet">
     <p class="local">Values are computed in your browser and never leave your device.</p>
-    <p class="small">No data is stored or sent anywhere. Works offline once loaded. KARMA v2.1.0 (2026-12-04)</p>
+    <p class="small">No data is stored or sent anywhere. Works offline once loaded. KARMA v2.2.0 (2026-12-04)</p>
     <p class="copy">© 2026 Chang-Hwan Yoon, MD, PhD · Seoul National University Bundang Hospital</p>
     <p class="credit">Model: KARMA investigators · Web calculator: Ki-Hyun Jeon, SNUBH</p>
   </div>
@@ -520,6 +528,16 @@ function karma(x) {
     update();
   });
   update();
+
+  // Background photograph dims as the page scrolls towards About.
+  var scene = document.querySelector(".scene"), fading = false;
+  function fade() {
+    fading = false;
+    var f = Math.max(0.4, 1 - window.scrollY / (1.6 * window.innerHeight));
+    scene.style.setProperty("--fade", f.toFixed(3));
+  }
+  window.addEventListener("scroll", function () { if (!fading) { fading = true; requestAnimationFrame(fade); } }, { passive: true });
+  fade();
 
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
     window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
